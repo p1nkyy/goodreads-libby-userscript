@@ -46,4 +46,4 @@ Userscripts are set up to automatically update. You can check for updates from w
 
 ## Issues
 
-Please report any issues within this repository's [issue section](https://github.com/Dylancyclone/goodreads-libby-userscript/issues). I'm not a very active userscript developer, so Greasyfork messages are a little more difficult to work with. Thanks!
+Please report any issues within this repository's [issue section](https://github.com/p1nkyy/goodreads-libby-userscript/issues).
