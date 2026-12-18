@@ -11,22 +11,34 @@ Userscript that will search for the book you are looking at on Goodreads across 
     * [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/)
 
 2. Install:
-
     * Install the script directly from GitHub through this link: [Install](https://github.com/Dylancyclone/goodreads-libby-userscript/raw/main/goodreads-libby.user.js).
-    * Install the script from [GreasyFork](https://greasyfork.org/en/scripts/440958-goodreads-libby-results) (GF)
-<!-- * Or, install the scripts from [OpenUserJS](https://openuserjs.org/users/Dylancyclone/scripts) (OU). -->
+   
 
 ## Usage
 
-Go to the libby web app's main menu (https://libbyapp.com/interview/menu) and click the "Save Libraries" button.
+1. Open any book on Goodreads.
+2. Below the book's description you'll see a **Libby results** panel.
+3. Click **Edit libraries**, type or paste your libraries, and click **Save**
 
-![The Save Libraries button](./libby.png)
+### Adding your libraries
 
-Then, search for a book on Goodreads. When you've found a book, the userscript will search across all your libby libraries and show the results under the book's description.
+In the **Edit libraries** box you can enter:
 
-![The search results on Goodreads](./goodreads.png)
+* **Library keys** — the short name a library uses on OverDrive or Libby.
+* **OverDrive links** — for example `https://lapl.overdrive.com` or `https://nypl.overdrive.com...` (the script pulls out the key).
+* **Libby links** — for example `https://libbyapp.com/search/queerliblib/...` (the script pulls out the key).
 
-You can then click the number of results to be taken to the search page for that library.
+Separate entries with commas or new lines. Duplicates are ignored. The script looks up each library's display name automatically and remembers it.
+
+Example:
+
+Not sure of a library's key? Open the library's OverDrive or Libby search page in your browser and copy the address from the address bar — the script can read it from the link. A wrong key shows **library not found** in that row, and the rest still work.
+
+### Seeing the results
+
+After saving, each library gets a row with `X 📕 / Y 🎧` (eBooks / audiobooks). Click a count to open that library's search for the book.
+
+Use the **Open links in** switch to choose whether the counts open in Libby or OverDrive. Your choice is remembered.
 
 ## Updating
 
