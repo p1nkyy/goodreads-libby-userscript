@@ -30,7 +30,7 @@ Userscript that will search for the book you are looking at on Goodreads across 
 In the **Edit libraries** box you can enter:
 
 * **Library keys** — the short name a library uses on OverDrive or Libby.
-* **OverDrive links** — for example `https://lapl.overdrive.com` or `https://nypl.overdrive.com...` (the script pulls out the key).
+* **OverDrive links** — for example `https://lapl.overdrive.com` or `https://nypl.overdrive.com` (the script pulls out the key).
 * **Libby links** — for example `https://libbyapp.com/search/queerliblib/...` (the script pulls out the key).
 
 Separate entries with commas or new lines. Duplicates are ignored. The script looks up each library's display name automatically and remembers it.
