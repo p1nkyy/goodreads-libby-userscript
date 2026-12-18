@@ -21,6 +21,7 @@ Userscript that will search for the book you are looking at on Goodreads across 
    <img width="1605" height="1873" alt="userscript 1" src="https://github.com/user-attachments/assets/3a61ae41-7c38-4fab-be97-5e36f81a1bb3" />
 
 3. Click **Edit libraries**, type or paste your libraries, and click **Save**
+   
    <img width="1147" height="235" alt="image" src="https://github.com/user-attachments/assets/729c7769-a84d-4931-84e9-7d1aa94597c7" />
 
 
