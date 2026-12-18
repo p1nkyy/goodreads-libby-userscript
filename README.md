@@ -1,6 +1,6 @@
 # Goodreads Libby Userscript
 
-Userscript that will search for the book you are looking at on Goodreads across all your libby libraries. Forked from [Dylancyclone](https://github.com/Dylancyclone/goodreads-libby-userscript).
+Userscript that will search for the book you are looking at on Goodreads across all your libby libraries. Forked from [Dylancyclone](https://github.com/Dylancyclone/goodreads-libby-userscript) with the help of AI assistant.
 
 ## Installation
 
@@ -11,7 +11,7 @@ Userscript that will search for the book you are looking at on Goodreads across 
     * [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/)
 
 2. Install:
-    * Install the script directly from GitHub through this link: [Install](https://github.com/p1nkyy/goodreads-libby-userscript/blob/main/goodreads-libby.user.js).
+    * Install the script directly from GitHub through this link: [Install](https://github.com/p1nkyy/goodreads-libby-userscript/raw/main/goodreads-libby.user.js).
    
 
 ## Usage
