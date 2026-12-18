@@ -1,6 +1,6 @@
 // ==UserScript==
-// @name         Goodreads Libby Results (custom libraries)
-// @namespace    https://github.com/Dylancyclone/goodreads-libby-userscript
+// @name         Goodreads Libby Results Updated
+// @namespace    https://github.com/p1nkyy/goodreads-libby-userscript
 // @version      1.3.0
 // @description  Searches for the book you are looking at on Goodreads across a list of libraries you enter (OverDrive catalog)
 // @author       Dylancyclone (fork with custom library list)
