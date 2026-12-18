@@ -10,8 +10,7 @@ Searches Goodreads books across your own libraries list to Overdrive/Libby. Fork
     * [Violentmonkey](https://violentmonkey.github.io/get-it/)
     * [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/)
 
-2. Install:
-    * Install the script directly from GitHub through this link: [Install](https://github.com/p1nkyy/goodreads-libby-userscript/raw/main/goodreads-libby.user.js).
+2. Install the script directly from GitHub through this link: [Install](https://github.com/p1nkyy/goodreads-libby-userscript/raw/main/goodreads-libby.user.js).
    
 
 ## Usage
