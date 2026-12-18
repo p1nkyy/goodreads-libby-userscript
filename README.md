@@ -1,6 +1,6 @@
 # Goodreads Libby Userscript
 
-Userscript that will search for the book you are looking at on Goodreads across all your libby libraries. Forked from [Dylancyclone](https://github.com/Dylancyclone/goodreads-libby-userscript) with the help of AI assistant.
+Searches Goodreads books across your own libraries list to Overdrive/Libby. Forked from [Dylancyclone](https://github.com/Dylancyclone/goodreads-libby-userscript) with the help of AI assistant.
 
 ## Installation
 
