@@ -7,6 +7,8 @@
 // @match        https://libbyapp.com/interview/menu
 // @include      /^https?://.*\.goodreads\.com/book/show.*$/
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=libbyapp.com
+// @updateURL    https://raw.githubusercontent.com/p1nkyy/goodreads-libby-userscript/main/goodreads-libby.user.js
+// @downloadURL  https://raw.githubusercontent.com/p1nkyy/goodreads-libby-userscript/main/goodreads-libby.user.js
 // @grant        GM.setValue
 // @grant        GM.getValue
 // @license      MIT
